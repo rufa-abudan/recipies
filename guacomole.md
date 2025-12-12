@@ -2,7 +2,6 @@
 ## Ingredients
 * Avocado
 * Salt
-* Lemon
-* Apple
-* Pear
+* Lime
+* Coriander
 ## Method 
